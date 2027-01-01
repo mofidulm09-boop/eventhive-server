@@ -1,4 +1,4 @@
-import rateLimit from 'express-rate-limit';
+import { rateLimit } from 'express-rate-limit';
 
 // Login and signup are the endpoints worth brute-forcing, so they get a
 // tight limit: 10 attempts per IP per 15 minutes.
