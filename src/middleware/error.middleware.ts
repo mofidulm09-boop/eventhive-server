@@ -27,6 +27,14 @@ export const errorHandler = (
     return;
   }
 
+  if (err instanceof Error && err.message === 'Not allowed by CORS') {
+    res.status(403).json({
+      success: false,
+      message: 'This origin is not allowed to call the API',
+    });
+    return;
+  }
+
   if (err instanceof AppError) {
     res.status(err.statusCode).json({
       success: false,

@@ -3,7 +3,9 @@ import { env } from './env';
 
 export const pool = new Pool({
   connectionString: env.DATABASE_URL,
-  ssl: { rejectUnauthorized: false },
+  // Neon serves a certificate signed by a public CA, so normal verification
+  // works. sslmode=require in the connection string turns SSL on.
+  ssl: true,
 });
 
 export const connectDB = async (): Promise<void> => {
