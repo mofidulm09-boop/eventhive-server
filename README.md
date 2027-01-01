@@ -8,6 +8,10 @@ Built with Node.js, TypeScript, Express 5 and PostgreSQL (native `pg` driver, ra
 
 https://eventhive-api-topaz.vercel.app
 
+## Interview Video
+
+https://drive.google.com/drive/folders/15FRpJoL9I0MiIA9Qx-nRFvys4UyHnbZc?usp=drive_link
+
 ## Tech Stack
 
 - Node.js 22+ / TypeScript (strict mode)
